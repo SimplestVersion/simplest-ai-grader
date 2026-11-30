@@ -1,0 +1,60 @@
+prompt_id,experiment,bank,mix,order,mapping,items_differing_from_averaged_balanced_verdict
+five 4:1|o0,mix5,five,4:1,0,yesno,4
+five 4:1|o1,mix5,five,4:1,1,yesno,6
+five 4:1|o2,mix5,five,4:1,2,yesno,4
+five 4:1|o3,mix5,five,4:1,3,yesno,8
+five 4:1|o4,mix5,five,4:1,4,yesno,12
+five 1:4|o0,mix5,five,1:4,0,yesno,6
+five 1:4|o1,mix5,five,1:4,1,yesno,5
+five 1:4|o2,mix5,five,1:4,2,yesno,6
+five 1:4|o3,mix5,five,1:4,3,yesno,6
+five 1:4|o4,mix5,five,1:4,4,yesno,7
+bankA 1:3|o0,banks,A,1:3,0,yesno,5
+bankA 1:3|o1,banks,A,1:3,1,yesno,3
+bankA 1:3|o2,banks,A,1:3,2,yesno,5
+bankA 1:3|o3,banks,A,1:3,3,yesno,9
+bankA 2:2|o0,banks,A,2:2,0,yesno,11
+bankA 2:2|o1,banks,A,2:2,1,yesno,3
+bankA 2:2|o2,banks,A,2:2,2,yesno,4
+bankA 2:2|o3,banks,A,2:2,3,yesno,14
+bankA 3:1|o0,banks,A,3:1,0,yesno,14
+bankA 3:1|o1,banks,A,3:1,1,yesno,8
+bankA 3:1|o2,banks,A,3:1,2,yesno,6
+bankA 3:1|o3,banks,A,3:1,3,yesno,10
+bankB 1:3|o0,banks,B,1:3,0,yesno,7
+bankB 1:3|o1,banks,B,1:3,1,yesno,8
+bankB 1:3|o2,banks,B,1:3,2,yesno,6
+bankB 1:3|o3,banks,B,1:3,3,yesno,2
+bankB 2:2|o0,banks,B,2:2,0,yesno,8
+bankB 2:2|o1,banks,B,2:2,1,yesno,5
+bankB 2:2|o2,banks,B,2:2,2,yesno,9
+bankB 2:2|o3,banks,B,2:2,3,yesno,6
+bankB 3:1|o0,banks,B,3:1,0,yesno,5
+bankB 3:1|o1,banks,B,3:1,1,yesno,5
+bankB 3:1|o2,banks,B,3:1,2,yesno,8
+bankB 3:1|o3,banks,B,3:1,3,yesno,3
+bankA 2:2 reversed|o0|rev,reverse,A,2:2,0,yesno,7
+bankA 2:2 reversed|o1|rev,reverse,A,2:2,1,yesno,6
+bankA 2:2 reversed|o2|rev,reverse,A,2:2,2,yesno,10
+bankA 2:2 reversed|o3|rev,reverse,A,2:2,3,yesno,7
+bankB 2:2 reversed|o0|rev,reverse,B,2:2,0,yesno,5
+bankB 2:2 reversed|o1|rev,reverse,B,2:2,1,yesno,10
+bankB 2:2 reversed|o2|rev,reverse,B,2:2,2,yesno,5
+bankB 2:2 reversed|o3|rev,reverse,B,2:2,3,yesno,8
+zero|o0,zero,,0,0,yesno,9
+bankA 2:2 A=correct|o0,labelswap,A,2:2,0,A=correct,6
+bankA 2:2 A=correct|o1,labelswap,A,2:2,1,A=correct,7
+bankA 2:2 A=correct|o2,labelswap,A,2:2,2,A=correct,11
+bankA 2:2 A=correct|o3,labelswap,A,2:2,3,A=correct,17
+bankA 2:2 B=correct|o0,labelswap,A,2:2,0,B=correct,58
+bankA 2:2 B=correct|o1,labelswap,A,2:2,1,B=correct,42
+bankA 2:2 B=correct|o2,labelswap,A,2:2,2,B=correct,18
+bankA 2:2 B=correct|o3,labelswap,A,2:2,3,B=correct,47
+bankB 2:2 A=correct|o0,labelswap,B,2:2,0,A=correct,7
+bankB 2:2 A=correct|o1,labelswap,B,2:2,1,A=correct,10
+bankB 2:2 A=correct|o2,labelswap,B,2:2,2,A=correct,7
+bankB 2:2 A=correct|o3,labelswap,B,2:2,3,A=correct,8
+bankB 2:2 B=correct|o0,labelswap,B,2:2,0,B=correct,84
+bankB 2:2 B=correct|o1,labelswap,B,2:2,1,B=correct,42
+bankB 2:2 B=correct|o2,labelswap,B,2:2,2,B=correct,70
+bankB 2:2 B=correct|o3,labelswap,B,2:2,3,B=correct,42

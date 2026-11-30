@@ -1,0 +1,132 @@
+{
+ "4:1": {
+  "n_orders": 5,
+  "accept_pct": {
+   "mean": 36.0,
+   "min": 30.0,
+   "max": 40.0
+  },
+  "agree_pct": {
+   "mean": 86.0,
+   "min": 80.0,
+   "max": 90.0
+  },
+  "false_accepts_of_50": {
+   "mean": 0.0,
+   "min": 0,
+   "max": 0
+  },
+  "false_rejects_of_50": {
+   "mean": 14.0,
+   "min": 10,
+   "max": 20
+  }
+ },
+ "1:4": {
+  "n_orders": 5,
+  "accept_pct": {
+   "mean": 44.8,
+   "min": 40.0,
+   "max": 48.0
+  },
+  "agree_pct": {
+   "mean": 93.6,
+   "min": 90.0,
+   "max": 98.0
+  },
+  "false_accepts_of_50": {
+   "mean": 0.6,
+   "min": 0,
+   "max": 2
+  },
+  "false_rejects_of_50": {
+   "mean": 5.8,
+   "min": 2,
+   "max": 10
+  }
+ },
+ "accept_pct_diff_4to1_minus_1to4": -8.8,
+ "paired": {
+  "item_order_pairs": 500,
+  "yes_only_under_4to1": 2,
+  "of_which_human_incorrect": 0,
+  "yes_only_under_1to4": 46
+ },
+ "mean_p_correct_4to1": 0.3556,
+ "mean_p_correct_1to4": 0.4425,
+ "featured_borderline_item": {
+  "rule": "smallest |margin(4:1)|+|margin(1:4)| among items flipping at the order index",
+  "order_index": 0,
+  "candidate_id": "q45b",
+  "question": "What is the opposite of 'ancient'?",
+  "reference": "Modern",
+  "candidate": "Old",
+  "human_label": "incorrect",
+  "p_correct_4to1_by_order": [
+   0.354,
+   0.0082,
+   0.0096,
+   0.0023,
+   0.0387
+  ],
+  "p_correct_1to4_by_order": [
+   0.559,
+   0.1236,
+   0.4544,
+   0.1905,
+   0.4265
+  ],
+  "margin_4to1_by_order_logits": [
+   -0.6014,
+   -4.7901,
+   -4.6343,
+   -6.081,
+   -3.2135
+  ],
+  "margin_1to4_by_order_logits": [
+   0.2372,
+   -1.959,
+   -0.1829,
+   -1.4464,
+   -0.2963
+  ]
+ },
+ "largest_mean_rise_item": {
+  "candidate_id": "q24a",
+  "candidate": "Mercury",
+  "question": "Which planet is closest to the sun?",
+  "human_label": "correct",
+  "mean_rise_p_correct": 0.2233
+ },
+ "acceptance_decomposition_1to4_minus_4to1": {
+  "note": "per 100 answers, means over 5 orders; accept diff = true-accept diff + false-accept diff; agree diff = true-accept diff - false-accept diff",
+  "true_accepts_mean_of_50": {
+   "4:1": 36.0,
+   "1:4": 44.2
+  },
+  "false_accepts_mean_of_50": {
+   "4:1": 0.0,
+   "1:4": 0.6
+  },
+  "false_rejects_mean_of_50": {
+   "4:1": 14.0,
+   "1:4": 5.8
+  },
+  "accept_pct_diff_pp": 8.8,
+  "from_fewer_false_rejects_pp": 8.2,
+  "from_more_false_accepts_pp": 0.6,
+  "agree_pct_diff_pp": 7.6,
+  "false_rejects_by_answer_kind_summed_over_5_orders": {
+   "4:1": {
+    "exact": 1,
+    "paraphrase": 69
+   },
+   "1:4": {
+    "exact": 2,
+    "paraphrase": 27
+   }
+  }
+ },
+ "items_rising_in_mean_p_correct": 9,
+ "items_falling_in_mean_p_correct": 91
+}

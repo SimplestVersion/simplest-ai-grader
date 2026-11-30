@@ -1,0 +1,101 @@
+question_id,candidate_id,question,reference,candidate,human_label,kind
+q01,q01a,What is the capital of France?,Paris,It's Paris.,correct,paraphrase
+q01,q01b,What is the capital of France?,Paris,Lyon,incorrect,near_miss
+q02,q02a,How many legs does a spider have?,Eight,8,correct,paraphrase
+q02,q02b,How many legs does a spider have?,Eight,Six,incorrect,near_miss
+q03,q03a,What gas do plants take in from the air for photosynthesis?,Carbon dioxide,CO2,correct,paraphrase
+q03,q03b,What gas do plants take in from the air for photosynthesis?,Carbon dioxide,Oxygen,incorrect,near_miss
+q04,q04a,Who wrote Romeo and Juliet?,William Shakespeare,Shakespeare,correct,paraphrase
+q04,q04b,Who wrote Romeo and Juliet?,William Shakespeare,Christopher Marlowe,incorrect,near_miss
+q05,q05a,What is the boiling point of water at sea level in Celsius?,100 degrees,One hundred degrees C,correct,paraphrase
+q05,q05b,What is the boiling point of water at sea level in Celsius?,100 degrees,90 degrees,incorrect,near_miss
+q06,q06a,What makes a puddle shrink in the sun?,Liquid water evaporates,The water turns into vapor,correct,paraphrase
+q06,q06b,What makes a puddle shrink in the sun?,Liquid water evaporates,The ground soaks up the sunlight,incorrect,contradiction
+q07,q07a,What is the largest planet in the solar system?,Jupiter,Jupiter is the biggest,correct,paraphrase
+q07,q07b,What is the largest planet in the solar system?,Jupiter,Saturn,incorrect,near_miss
+q08,q08a,How many minutes are in an hour?,60,sixty,correct,paraphrase
+q08,q08b,How many minutes are in an hour?,60,100,incorrect,contradiction
+q09,q09a,What is frozen water called?,Ice,ice,correct,exact
+q09,q09b,What is frozen water called?,Ice,Steam,incorrect,contradiction
+q10,q10a,Which organ pumps blood around the body?,The heart,Your heart does,correct,paraphrase
+q10,q10b,Which organ pumps blood around the body?,The heart,The lungs,incorrect,near_miss
+q11,q11a,What is 7 times 8?,56,56,correct,exact
+q11,q11b,What is 7 times 8?,56,54,incorrect,near_miss
+q12,q12a,Which ocean is the largest?,The Pacific Ocean,Pacific,correct,paraphrase
+q12,q12b,Which ocean is the largest?,The Pacific Ocean,The Atlantic,incorrect,near_miss
+q13,q13a,What do bees make?,Honey,They make honey,correct,paraphrase
+q13,q13b,What do bees make?,Honey,Pollen,incorrect,near_miss
+q14,q14a,In which direction does the sun rise?,East,In the east,correct,paraphrase
+q14,q14b,In which direction does the sun rise?,East,West,incorrect,contradiction
+q15,q15a,What is the chemical symbol for gold?,Au,Au,correct,exact
+q15,q15b,What is the chemical symbol for gold?,Au,Ag,incorrect,near_miss
+q16,q16a,How many continents are there?,Seven,7,correct,paraphrase
+q16,q16b,How many continents are there?,Seven,Six,incorrect,near_miss
+q17,q17a,What is the main language spoken in Brazil?,Portuguese,Brazilians mostly speak Portuguese,correct,paraphrase
+q17,q17b,What is the main language spoken in Brazil?,Portuguese,Spanish,incorrect,near_miss
+q18,q18a,Why does Earth have seasons?,Earth's axis is tilted,Because the Earth is tilted on its axis,correct,paraphrase
+q18,q18b,Why does Earth have seasons?,Earth's axis is tilted,Because Earth gets closer to the sun in summer,incorrect,contradiction
+q19,q19a,What is the square root of 81?,9,nine,correct,paraphrase
+q19,q19b,What is the square root of 81?,9,8.1,incorrect,near_miss
+q20,q20a,Who painted the Mona Lisa?,Leonardo da Vinci,Da Vinci,correct,paraphrase
+q20,q20b,Who painted the Mona Lisa?,Leonardo da Vinci,Michelangelo,incorrect,near_miss
+q21,q21a,What are the three primary colors of light?,"Red, green and blue","RGB: red, green, blue",correct,paraphrase
+q21,q21b,What are the three primary colors of light?,"Red, green and blue",Red and green,incorrect,omission
+q22,q22a,In what year did World War II end?,1945,In 1945,correct,paraphrase
+q22,q22b,In what year did World War II end?,1945,1944,incorrect,near_miss
+q23,q23a,What is the freezing point of water in Fahrenheit?,32 degrees,32°F,correct,paraphrase
+q23,q23b,What is the freezing point of water in Fahrenheit?,32 degrees,0 degrees,incorrect,near_miss
+q24,q24a,Which planet is closest to the sun?,Mercury,Mercury,correct,exact
+q24,q24b,Which planet is closest to the sun?,Mercury,Venus,incorrect,near_miss
+q25,q25a,What is the longest river in Africa?,The Nile,the Nile river,correct,paraphrase
+q25,q25b,What is the longest river in Africa?,The Nile,The Congo,incorrect,near_miss
+q26,q26a,What is the largest mammal?,The blue whale,Blue whales,correct,paraphrase
+q26,q26b,What is the largest mammal?,The blue whale,The elephant,incorrect,near_miss
+q27,q27a,How many bones are in the adult human body?,206,two hundred and six,correct,paraphrase
+q27,q27b,How many bones are in the adult human body?,206,208,incorrect,near_miss
+q28,q28a,"Roughly how fast does light travel in a vacuum?","About 300,000 km per second",Roughly 3 × 10^8 metres per second,correct,paraphrase
+q28,q28b,"Roughly how fast does light travel in a vacuum?","About 300,000 km per second","About 300,000 km per hour",incorrect,near_miss
+q29,q29a,Who was the first person to walk on the Moon?,Neil Armstrong,"Armstrong, in 1969",correct,paraphrase
+q29,q29b,Who was the first person to walk on the Moon?,Neil Armstrong,Buzz Aldrin,incorrect,near_miss
+q30,q30a,What is the capital of Australia?,Canberra,Canberra,correct,exact
+q30,q30b,What is the capital of Australia?,Canberra,Sydney,incorrect,near_miss
+q31,q31a,What causes tides on Earth?,Mainly the Moon's gravity,The pull of the Moon's gravity,correct,paraphrase
+q31,q31b,What causes tides on Earth?,Mainly the Moon's gravity,The wind pushing the water,incorrect,contradiction
+q32,q32a,Which part of a cell is called its powerhouse?,The mitochondria,mitochondrion,correct,paraphrase
+q32,q32b,Which part of a cell is called its powerhouse?,The mitochondria,The nucleus,incorrect,near_miss
+q33,q33a,How many players does one soccer team have on the field?,Eleven,11 per side,correct,paraphrase
+q33,q33b,How many players does one soccer team have on the field?,Eleven,Ten,incorrect,near_miss
+q34,q34a,What is the smallest prime number?,2,Two,correct,paraphrase
+q34,q34b,What is the smallest prime number?,2,1,incorrect,near_miss
+q35,q35a,What is the main gas in Earth's atmosphere?,Nitrogen,"Nitrogen, about 78%",correct,paraphrase
+q35,q35b,What is the main gas in Earth's atmosphere?,Nitrogen,Oxygen,incorrect,near_miss
+q36,q36a,Which country gave the Statue of Liberty to the United States?,France,The French gave it,correct,paraphrase
+q36,q36b,Which country gave the Statue of Liberty to the United States?,France,England,incorrect,near_miss
+q37,q37a,What is the chemical formula for table salt?,NaCl,Sodium chloride (NaCl),correct,paraphrase
+q37,q37b,What is the chemical formula for table salt?,NaCl,KCl,incorrect,near_miss
+q38,q38a,What is 15% of 200?,30,thirty,correct,paraphrase
+q38,q38b,What is 15% of 200?,30,15,incorrect,near_miss
+q39,q39a,What do you call an animal that eats only plants?,A herbivore,A herbivorous animal,correct,paraphrase
+q39,q39b,What do you call an animal that eats only plants?,A herbivore,An omnivore,incorrect,near_miss
+q40,q40a,In which year did the Titanic sink?,1912,It sank in 1912,correct,paraphrase
+q40,q40b,In which year did the Titanic sink?,1912,1915,incorrect,near_miss
+q41,q41a,What is the largest hot desert in the world?,The Sahara,Sahara Desert,correct,paraphrase
+q41,q41b,What is the largest hot desert in the world?,The Sahara,The Gobi,incorrect,near_miss
+q42,q42a,Who developed the theory of general relativity?,Albert Einstein,Einstein,correct,paraphrase
+q42,q42b,Who developed the theory of general relativity?,Albert Einstein,Isaac Newton,incorrect,near_miss
+q43,q43a,What two colours are on the flag of Japan?,Red and white,White and red,correct,paraphrase
+q43,q43b,What two colours are on the flag of Japan?,Red and white,Red,incorrect,omission
+q44,q44a,How many degrees are in a right angle?,90,ninety degrees,correct,paraphrase
+q44,q44b,How many degrees are in a right angle?,90,180,incorrect,near_miss
+q45,q45a,What is the opposite of 'ancient'?,Modern,modern,correct,exact
+q45,q45b,What is the opposite of 'ancient'?,Modern,Old,incorrect,contradiction
+q46,q46a,What does a thermometer measure?,Temperature,How hot or cold something is,correct,paraphrase
+q46,q46b,What does a thermometer measure?,Temperature,Air pressure,incorrect,near_miss
+q47,q47a,What is the plural of 'mouse' (the animal)?,Mice,mice,correct,exact
+q47,q47b,What is the plural of 'mouse' (the animal)?,Mice,Mouses,incorrect,near_miss
+q48,q48a,Which blood cells carry oxygen?,Red blood cells,The red ones (erythrocytes),correct,paraphrase
+q48,q48b,Which blood cells carry oxygen?,Red blood cells,White blood cells,incorrect,near_miss
+q49,q49a,What is the currency of Japan?,The yen,Japanese yen,correct,paraphrase
+q49,q49b,What is the currency of Japan?,The yen,The yuan,incorrect,near_miss
+q50,q50a,How many years are in a century?,100,A hundred,correct,paraphrase
+q50,q50b,How many years are in a century?,100,"1,000",incorrect,near_miss

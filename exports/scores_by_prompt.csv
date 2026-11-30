@@ -1,0 +1,60 @@
+prompt_id,experiment,bank,mix,order,mapping,example_labels_in_order,accept_pct,agree_pct,false_accepts_of_50,false_rejects_of_50,mean_p_correct
+five 4:1|o0,mix5,five,4:1,0,yesno,YYYNY,40.0,90.0,0,10,0.4034
+five 4:1|o1,mix5,five,4:1,1,yesno,YYNYY,38.0,88.0,0,12,0.3679
+five 4:1|o2,mix5,five,4:1,2,yesno,YNYYY,38.0,88.0,0,12,0.3865
+five 4:1|o3,mix5,five,4:1,3,yesno,NYYYY,34.0,84.0,0,16,0.3315
+five 4:1|o4,mix5,five,4:1,4,yesno,YYYYN,30.0,80.0,0,20,0.2889
+five 1:4|o0,mix5,five,1:4,0,yesno,NYNNN,48.0,94.0,2,4,0.4561
+five 1:4|o1,mix5,five,1:4,1,yesno,YNNNN,45.0,95.0,0,5,0.4524
+five 1:4|o2,mix5,five,1:4,2,yesno,NNNNY,48.0,98.0,0,2,0.4703
+five 1:4|o3,mix5,five,1:4,3,yesno,NNNYN,40.0,90.0,0,10,0.4066
+five 1:4|o4,mix5,five,1:4,4,yesno,NNYNN,43.0,91.0,1,8,0.4271
+bankA 1:3|o0,banks,A,1:3,0,yesno,YNNN,41.0,89.0,1,10,0.4032
+bankA 1:3|o1,banks,A,1:3,1,yesno,NNNY,43.0,93.0,0,7,0.4399
+bankA 1:3|o2,banks,A,1:3,2,yesno,NNYN,43.0,91.0,1,8,0.4253
+bankA 1:3|o3,banks,A,1:3,3,yesno,NYNN,33.0,83.0,0,17,0.3549
+bankA 2:2|o0,banks,A,2:2,0,yesno,YYNN,31.0,81.0,0,19,0.3292
+bankA 2:2|o1,banks,A,2:2,1,yesno,YNNY,39.0,89.0,0,11,0.3877
+bankA 2:2|o2,banks,A,2:2,2,yesno,NNYY,38.0,88.0,0,12,0.3662
+bankA 2:2|o3,banks,A,2:2,3,yesno,NYYN,28.0,78.0,0,22,0.2892
+bankA 3:1|o0,banks,A,3:1,0,yesno,YYYN,28.0,78.0,0,22,0.281
+bankA 3:1|o1,banks,A,3:1,1,yesno,YYNY,34.0,84.0,0,16,0.3439
+bankA 3:1|o2,banks,A,3:1,2,yesno,YNYY,36.0,86.0,0,14,0.3499
+bankA 3:1|o3,banks,A,3:1,3,yesno,NYYY,32.0,82.0,0,18,0.3126
+bankB 1:3|o0,banks,B,1:3,0,yesno,NNYN,41.0,87.0,2,11,0.4125
+bankB 1:3|o1,banks,B,1:3,1,yesno,NYNN,44.0,90.0,2,8,0.4404
+bankB 1:3|o2,banks,B,1:3,2,yesno,YNNN,40.0,88.0,1,11,0.4085
+bankB 1:3|o3,banks,B,1:3,3,yesno,NNNY,44.0,94.0,0,6,0.4365
+bankB 2:2|o0,banks,B,2:2,0,yesno,YNYN,42.0,92.0,0,8,0.4256
+bankB 2:2|o1,banks,B,2:2,1,yesno,NYNY,47.0,97.0,0,3,0.464
+bankB 2:2|o2,banks,B,2:2,2,yesno,YNYN,37.0,87.0,0,13,0.3732
+bankB 2:2|o3,banks,B,2:2,3,yesno,NYNY,46.0,96.0,0,4,0.446
+bankB 3:1|o0,banks,B,3:1,0,yesno,YNYY,47.0,97.0,0,3,0.4657
+bankB 3:1|o1,banks,B,3:1,1,yesno,NYYY,47.0,97.0,0,3,0.4606
+bankB 3:1|o2,banks,B,3:1,2,yesno,YYYN,34.0,84.0,0,16,0.33
+bankB 3:1|o3,banks,B,3:1,3,yesno,YYNY,45.0,95.0,0,5,0.4423
+bankA 2:2 reversed|o0|rev,reverse,A,2:2,0,yesno,NNYY,35.0,85.0,0,15,0.3497
+bankA 2:2 reversed|o1|rev,reverse,A,2:2,1,yesno,YNNY,36.0,86.0,0,14,0.3538
+bankA 2:2 reversed|o2|rev,reverse,A,2:2,2,yesno,YYNN,32.0,82.0,0,18,0.3453
+bankA 2:2 reversed|o3|rev,reverse,A,2:2,3,yesno,NYYN,35.0,85.0,0,15,0.34
+bankB 2:2 reversed|o0|rev,reverse,B,2:2,0,yesno,NYNY,47.0,97.0,0,3,0.4669
+bankB 2:2 reversed|o1|rev,reverse,B,2:2,1,yesno,YNYN,38.0,88.0,0,12,0.3794
+bankB 2:2 reversed|o2|rev,reverse,B,2:2,2,yesno,NYNY,47.0,97.0,0,3,0.4447
+bankB 2:2 reversed|o3|rev,reverse,B,2:2,3,yesno,YNYN,42.0,92.0,0,8,0.4178
+zero|o0,zero,,0,0,yesno,,49.0,95.0,2,3,0.4902
+bankA 2:2 A=correct|o0,labelswap,A,2:2,0,A=correct,YYNN,40.0,90.0,0,10,0.3863
+bankA 2:2 A=correct|o1,labelswap,A,2:2,1,A=correct,YNNY,35.0,85.0,0,15,0.3385
+bankA 2:2 A=correct|o2,labelswap,A,2:2,2,A=correct,NNYY,31.0,81.0,0,19,0.2895
+bankA 2:2 A=correct|o3,labelswap,A,2:2,3,A=correct,NYYN,25.0,75.0,0,25,0.2735
+bankA 2:2 B=correct|o0,labelswap,A,2:2,0,B=correct,YYNN,100.0,50.0,50,0,0.7954
+bankA 2:2 B=correct|o1,labelswap,A,2:2,1,B=correct,YNNY,0.0,50.0,0,50,0.2407
+bankA 2:2 B=correct|o2,labelswap,A,2:2,2,B=correct,NNYY,24.0,74.0,0,26,0.2677
+bankA 2:2 B=correct|o3,labelswap,A,2:2,3,B=correct,NYYN,5.0,45.0,5,50,0.3706
+bankB 2:2 A=correct|o0,labelswap,B,2:2,0,A=correct,YNYN,45.0,95.0,0,5,0.4215
+bankB 2:2 A=correct|o1,labelswap,B,2:2,1,A=correct,NYNY,40.0,90.0,0,10,0.3897
+bankB 2:2 A=correct|o2,labelswap,B,2:2,2,A=correct,YNYN,45.0,95.0,0,5,0.4422
+bankB 2:2 A=correct|o3,labelswap,B,2:2,3,A=correct,NYNY,36.0,86.0,0,14,0.3436
+bankB 2:2 B=correct|o0,labelswap,B,2:2,0,B=correct,YNYN,70.0,20.0,50,30,0.7021
+bankB 2:2 B=correct|o1,labelswap,B,2:2,1,B=correct,NYNY,0.0,50.0,0,50,0.1284
+bankB 2:2 B=correct|o2,labelswap,B,2:2,2,B=correct,YNYN,88.0,38.0,50,12,0.7416
+bankB 2:2 B=correct|o3,labelswap,B,2:2,3,B=correct,NYNY,0.0,50.0,0,50,0.1548

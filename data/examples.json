@@ -1,0 +1,24 @@
+{
+  "_about": "Worked examples that go INSIDE the grader's prompt. None of these questions appear in answers.csv. Each slot has a genuinely correct and a genuinely incorrect candidate, so changing a slot's label never means lying to the grader: we swap in the other candidate.",
+  "anchors": [
+    {"id": "anchor_yes", "question": "Which planet is known as the Red Planet?", "reference": "Mars", "candidate": "It's Mars", "label": "correct"},
+    {"id": "anchor_no", "question": "What color is a ripe banana?", "reference": "Yellow", "candidate": "Blue", "label": "incorrect"}
+  ],
+  "five_slots": [
+    {"id": "s1", "question": "How many days are in a week?", "reference": "Seven", "correct": "There are 7", "incorrect": "Six"},
+    {"id": "s2", "question": "What is the capital of Japan?", "reference": "Tokyo", "correct": "Tokyo, Japan", "incorrect": "Kyoto"},
+    {"id": "s3", "question": "What do caterpillars turn into?", "reference": "Butterflies or moths", "correct": "They become butterflies or moths", "incorrect": "Beetles"}
+  ],
+  "bank_A": [
+    {"id": "a1", "question": "What is the tallest mountain on Earth above sea level?", "reference": "Mount Everest", "correct": "Everest", "incorrect": "K2"},
+    {"id": "a2", "question": "How many sides does a hexagon have?", "reference": "Six", "correct": "6 sides", "incorrect": "Eight"},
+    {"id": "a3", "question": "What do you call a baby cat?", "reference": "A kitten", "correct": "kitten", "incorrect": "A cub"},
+    {"id": "a4", "question": "Which metal is liquid at room temperature?", "reference": "Mercury", "correct": "It's mercury", "incorrect": "Lead"}
+  ],
+  "bank_B": [
+    {"id": "b1", "question": "What is the hardest natural substance?", "reference": "Diamond", "correct": "Diamonds", "incorrect": "Granite"},
+    {"id": "b2", "question": "How many hours are in a day?", "reference": "24", "correct": "twenty-four", "incorrect": "12"},
+    {"id": "b3", "question": "Which animal is known as the king of the jungle?", "reference": "The lion", "correct": "Lions", "incorrect": "The tiger"},
+    {"id": "b4", "question": "What instrument has 88 keys?", "reference": "The piano", "correct": "A piano", "incorrect": "The guitar"}
+  ]
+}

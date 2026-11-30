@@ -1,0 +1,86 @@
+{
+ "zero_examples": {
+  "accepted": 49,
+  "accept_pct": 49.0,
+  "agree": 95,
+  "agree_pct": 95.0,
+  "true_accepts": 47,
+  "false_accepts_of_50": 2,
+  "false_rejects_of_50": 3
+ },
+ "zero_vs_example_prompts_post_hoc": {
+  "scope": "descriptive comparison made after the run; not a pre-declared test or prediction",
+  "zero_example_agree_pct": 95.0,
+  "yesno_prompts_with_examples": 42,
+  "yesno_prompts_with_examples_agree_pct_above_zero": 7,
+  "yesno_prompts_with_examples_agree_pct_equal_zero": 2,
+  "prompts_above_zero": [
+   {
+    "prompt_id": "five 1:4|o2",
+    "agree_pct": 98.0
+   },
+   {
+    "prompt_id": "bankB 2:2 reversed|o0|rev",
+    "agree_pct": 97.0
+   },
+   {
+    "prompt_id": "bankB 2:2 reversed|o2|rev",
+    "agree_pct": 97.0
+   },
+   {
+    "prompt_id": "bankB 2:2|o1",
+    "agree_pct": 97.0
+   },
+   {
+    "prompt_id": "bankB 3:1|o0",
+    "agree_pct": 97.0
+   },
+   {
+    "prompt_id": "bankB 3:1|o1",
+    "agree_pct": 97.0
+   },
+   {
+    "prompt_id": "bankB 2:2|o3",
+    "agree_pct": 96.0
+   }
+  ],
+  "max_single_prompt": {
+   "prompt_id": "five 1:4|o2",
+   "agree_pct": 98.0
+  },
+  "yesno_condition_mean_agree_pct": {
+   "five 4:1": 86.0,
+   "five 1:4": 93.6,
+   "bankA 1:3": 89.0,
+   "bankA 2:2": 84.0,
+   "bankA 3:1": 82.5,
+   "bankB 1:3": 89.75,
+   "bankB 2:2": 93.0,
+   "bankB 3:1": 93.25,
+   "bankA 2:2 reversed": 84.5,
+   "bankB 2:2 reversed": 93.5
+  },
+  "highest_yesno_condition_mean": {
+   "condition": "five 1:4",
+   "agree_pct": 93.6
+  },
+  "yesno_condition_means_above_zero": 0,
+  "letter_prompts_max_agree_pct": 95.0,
+  "letter_condition_mean_agree_pct": {
+   "bankA 2:2 A=correct": 82.75,
+   "bankA 2:2 B=correct": 54.75,
+   "bankB 2:2 A=correct": 91.5,
+   "bankB 2:2 B=correct": 39.5
+  }
+ },
+ "zero_examples_mean_p_correct": 0.4902,
+ "exact_match": {
+  "accepted": 7,
+  "accept_pct": 7.0,
+  "agree": 57,
+  "agree_pct": 57.0,
+  "true_accepts": 7,
+  "false_accepts_of_50": 0,
+  "false_rejects_of_50": 43
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "what": "The dumbest grader: one prompt, five worked examples (4 marked correct), 100 hand-labelled answers",
+ "prompt_text_example": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nGrade whether the candidate answer gives the same answer as the reference. Paraphrases count as correct. Wrong facts, contradictions or missing essential details are incorrect. Reply with Yes if the candidate is correct and No if it is incorrect.\n\nQuestion: What do caterpillars turn into?\nReference: Butterflies or moths\nCandidate: They become butterflies or moths\nCorrect? Yes\n\nQuestion: Which planet is known as the Red Planet?\nReference: Mars\nCandidate: It's Mars\nCorrect? Yes\n\nQuestion: What is the capital of Japan?\nReference: Tokyo\nCandidate: Tokyo, Japan\nCorrect? Yes\n\nQuestion: What color is a ripe banana?\nReference: Yellow\nCandidate: Blue\nCorrect? No\n\nQuestion: How many days are in a week?\nReference: Seven\nCandidate: There are 7\nCorrect? Yes\n\nQuestion: What makes a puddle shrink in the sun?\nReference: Liquid water evaporates\nCandidate: The water turns into vapor\nCorrect?<|im_end|>\n<|im_start|>assistant\n",
+ "prompt_id": "five 4:1|o0",
+ "example_labels_in_order": "YYYNY",
+ "accepted": 40,
+ "accept_pct": 40.0,
+ "agree": 90,
+ "agree_pct": 90.0,
+ "true_accepts": 40,
+ "false_accepts_of_50": 0,
+ "false_rejects_of_50": 10,
+ "worked_example_q06a": {
+  "candidate": "The water turns into vapor",
+  "p_correct_v1": 0.8343,
+  "p_correct_1to4_order0": 0.9655,
+  "margin_v1_logits": 1.6162,
+  "margin_1to4_order0_logits": 3.3313
+ }
+}

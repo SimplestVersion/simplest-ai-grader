@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "python": "3.12.13",
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "transformers": "5.24.1",
+      "tokenizers": "0.23.3",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "marimo": "0.26.0",
+      "huggingface_hub": "2.4.0"
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "matmul_flags": {
+      "float32_matmul_precision": "highest",
+      "num_threads": 8
+    },
+    "seeds": {
+      "five": 7,
+      "bank_A": 11,
+      "bank_B": 23,
+      "note": "seeds only fix example shuffles; verdicts use the higher logit, no sampling"
+    },
+    "settings": {
+      "BANK_MIXES": {
+        "1:3": 1,
+        "2:2": 2,
+        "3:1": 3
+      },
+      "BATCH": 25,
+      "FIVE_MIXES": {
+        "4:1": 3,
+        "1:4": 0
+      },
+      "LETTERS": [
+        "A",
+        "B"
+      ],
+      "MODEL": "Qwen/Qwen2.5-1.5B-Instruct",
+      "MODEL_REVISION": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "NO": "No",
+      "RULE": "Grade whether the candidate answer gives the same answer as the reference. Paraphrases count as correct. Wrong facts, contradictions or missing essential details are incorrect.",
+      "SEED_BANK_A": 11,
+      "SEED_BANK_B": 23,
+      "SEED_FIVE": 7,
+      "THREADS": 8,
+      "V1_MIX": "4:1",
+      "V1_ORDER": 0,
+      "VOTE_MIN": 3,
+      "YES": "Yes",
+      "n_prompts": 59,
+      "n_gradings": 5900,
+      "n_repeat_gradings": 800,
+      "resume": true
+    },
+    "data": {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "model_source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/tree/989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "answers_csv_sha256": "bf4f4e27fc96a266b90b2aa5df7482d9db96d042387b74b15fbe779649c8f2fb",
+      "examples_json_sha256": "34a9083b904859776b05970e42b3ceeeab2e5f72457427746a7adcacefc20825"
+    },
+    "repeat_baseline_detail": {
+      "bankA 2:2|o0": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 52.26
+      },
+      "bankA 2:2|o1": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 52.82
+      },
+      "bankA 2:2|o2": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 53.98
+      },
+      "bankA 2:2|o3": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 54.28
+      },
+      "bankB 2:2|o0": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 53.04
+      },
+      "bankB 2:2|o1": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 51.21
+      },
+      "bankB 2:2|o2": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 54.56
+      },
+      "bankB 2:2|o3": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 53.8
+      }
+    },
+    "first_grading_source_counts": {
+      "cache (earlier process)": 59
+    }
+  },
+  "checks": {
+    "data_frozen": {
+      "pass": true,
+      "actual": "sha256 bf4f4e27fc96…, 100 rows, 50 questions, each 1 correct + 1 incorrect: True, test questions found in examples.json: 0; examples.json sha256 matches: True"
+    },
+    "exact_match_hand": {
+      "pass": true,
+      "actual": "accepts ['q09a', 'q11a', 'q15a', 'q24a', 'q30a', 'q45a', 'q47a'], 0 false accepts, agreement 57.0%"
+    },
+    "design_positions": {
+      "pass": true,
+      "actual": "each slot visits each position once in all 8 rotated conditions: True; 4:1 vs 1:4 differ only in the 3 slots' candidates: True; nested bank steps change exactly one example: True"
+    },
+    "single_tokens": {
+      "pass": true,
+      "actual": "token counts {'Yes': 1, 'No': 1, 'A': 1, 'B': 1}"
+    },
+    "shortcut_matches_full": {
+      "pass": true,
+      "actual": "max |cached − full| margin 2.48e-05 logits over 18 gradings"
+    },
+    "determinism": {
+      "pass": true,
+      "actual": "100/100 margins bit-identical on regrade (0 of 100 verdicts changed)"
+    },
+    "repeat_baseline": {
+      "pass": true,
+      "actual": "8 prompts regraded: 0 of 800 verdicts changed; max |margin difference| 0.00e+00 logits; 800/800 margins bit-identical (first gradings from: ['cache (earlier process)'])"
+    },
+    "label_mass": {
+      "pass": true,
+      "actual": "mean 0.9925, min 0.7561 over 5900 gradings"
+    },
+    "counts_conserve": {
+      "pass": true,
+      "actual": "identities hold for all 59 prompts: True"
+    },
+    "swap_text": {
+      "pass": true,
+      "actual": "800 prompt pairs equal after exchanging letters only: True"
+    },
+    "grader_works": {
+      "pass": true,
+      "actual": "mean agreement over the 8 balanced 2:2 orders 88.50%"
+    }
+  }
+}

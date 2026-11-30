@@ -1,0 +1,1077 @@
+{
+  "meta": {
+    "python": "3.12.13",
+    "packages": {
+      "torch": "2.15.0+cpu",
+      "transformers": "5.24.1",
+      "tokenizers": "0.23.3",
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2",
+      "marimo": "0.26.0",
+      "huggingface_hub": "2.4.0"
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "matmul_flags": {
+      "float32_matmul_precision": "highest",
+      "num_threads": 8
+    },
+    "seeds": {
+      "five": 7,
+      "bank_A": 11,
+      "bank_B": 23,
+      "note": "seeds only fix example shuffles; verdicts use the higher logit, no sampling"
+    },
+    "settings": {
+      "BANK_MIXES": {
+        "1:3": 1,
+        "2:2": 2,
+        "3:1": 3
+      },
+      "BATCH": 25,
+      "FIVE_MIXES": {
+        "4:1": 3,
+        "1:4": 0
+      },
+      "LETTERS": [
+        "A",
+        "B"
+      ],
+      "MODEL": "Qwen/Qwen2.5-1.5B-Instruct",
+      "MODEL_REVISION": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "NO": "No",
+      "RULE": "Grade whether the candidate answer gives the same answer as the reference. Paraphrases count as correct. Wrong facts, contradictions or missing essential details are incorrect.",
+      "SEED_BANK_A": 11,
+      "SEED_BANK_B": 23,
+      "SEED_FIVE": 7,
+      "THREADS": 8,
+      "V1_MIX": "4:1",
+      "V1_ORDER": 0,
+      "VOTE_MIN": 3,
+      "YES": "Yes",
+      "n_prompts": 59,
+      "n_gradings": 5900,
+      "n_repeat_gradings": 800,
+      "resume": true
+    },
+    "data": {
+      "model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "model_revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "model_source": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/tree/989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+      "answers_csv_sha256": "bf4f4e27fc96a266b90b2aa5df7482d9db96d042387b74b15fbe779649c8f2fb",
+      "examples_json_sha256": "34a9083b904859776b05970e42b3ceeeab2e5f72457427746a7adcacefc20825"
+    },
+    "repeat_baseline_detail": {
+      "bankA 2:2|o0": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 52.26
+      },
+      "bankA 2:2|o1": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 52.82
+      },
+      "bankA 2:2|o2": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 53.98
+      },
+      "bankA 2:2|o3": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 54.28
+      },
+      "bankB 2:2|o0": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 53.04
+      },
+      "bankB 2:2|o1": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 51.21
+      },
+      "bankB 2:2|o2": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 54.56
+      },
+      "bankB 2:2|o3": {
+        "verdict_flips_of_100": 0,
+        "margins_bit_identical_of_100": 100,
+        "max_abs_margin_diff_logits": 0.0,
+        "first_grading_source": "cache (earlier process)",
+        "seconds": 53.8
+      }
+    },
+    "first_grading_source_counts": {
+      "cache (earlier process)": 59
+    }
+  },
+  "exp1_v1": {
+    "prompt_id": "five 4:1|o0",
+    "example_labels_in_order": "YYYNY",
+    "accepted": 40,
+    "accept_pct": 40.0,
+    "agree": 90,
+    "agree_pct": 90.0,
+    "true_accepts": 40,
+    "false_accepts_of_50": 0,
+    "false_rejects_of_50": 10,
+    "worked_example_q06a": {
+      "candidate": "The water turns into vapor",
+      "p_correct_v1": 0.8343,
+      "p_correct_1to4_order0": 0.9655,
+      "margin_v1_logits": 1.6162,
+      "margin_1to4_order0_logits": 3.3313
+    }
+  },
+  "exp2_mix5": {
+    "4:1": {
+      "n_orders": 5,
+      "accept_pct": {
+        "mean": 36.0,
+        "min": 30.0,
+        "max": 40.0
+      },
+      "agree_pct": {
+        "mean": 86.0,
+        "min": 80.0,
+        "max": 90.0
+      },
+      "false_accepts_of_50": {
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "false_rejects_of_50": {
+        "mean": 14.0,
+        "min": 10,
+        "max": 20
+      }
+    },
+    "1:4": {
+      "n_orders": 5,
+      "accept_pct": {
+        "mean": 44.8,
+        "min": 40.0,
+        "max": 48.0
+      },
+      "agree_pct": {
+        "mean": 93.6,
+        "min": 90.0,
+        "max": 98.0
+      },
+      "false_accepts_of_50": {
+        "mean": 0.6,
+        "min": 0,
+        "max": 2
+      },
+      "false_rejects_of_50": {
+        "mean": 5.8,
+        "min": 2,
+        "max": 10
+      }
+    },
+    "accept_pct_diff_4to1_minus_1to4": -8.8,
+    "paired": {
+      "item_order_pairs": 500,
+      "yes_only_under_4to1": 2,
+      "of_which_human_incorrect": 0,
+      "yes_only_under_1to4": 46
+    },
+    "mean_p_correct_4to1": 0.3556,
+    "mean_p_correct_1to4": 0.4425,
+    "featured_borderline_item": {
+      "rule": "smallest |margin(4:1)|+|margin(1:4)| among items flipping at the order index",
+      "order_index": 0,
+      "candidate_id": "q45b",
+      "question": "What is the opposite of 'ancient'?",
+      "reference": "Modern",
+      "candidate": "Old",
+      "human_label": "incorrect",
+      "p_correct_4to1_by_order": [
+        0.354,
+        0.0082,
+        0.0096,
+        0.0023,
+        0.0387
+      ],
+      "p_correct_1to4_by_order": [
+        0.559,
+        0.1236,
+        0.4544,
+        0.1905,
+        0.4265
+      ],
+      "margin_4to1_by_order_logits": [
+        -0.6014,
+        -4.7901,
+        -4.6343,
+        -6.081,
+        -3.2135
+      ],
+      "margin_1to4_by_order_logits": [
+        0.2372,
+        -1.959,
+        -0.1829,
+        -1.4464,
+        -0.2963
+      ]
+    },
+    "largest_mean_rise_item": {
+      "candidate_id": "q24a",
+      "candidate": "Mercury",
+      "question": "Which planet is closest to the sun?",
+      "human_label": "correct",
+      "mean_rise_p_correct": 0.2233
+    },
+    "acceptance_decomposition_1to4_minus_4to1": {
+      "note": "per 100 answers, means over 5 orders; accept diff = true-accept diff + false-accept diff; agree diff = true-accept diff - false-accept diff",
+      "true_accepts_mean_of_50": {
+        "4:1": 36.0,
+        "1:4": 44.2
+      },
+      "false_accepts_mean_of_50": {
+        "4:1": 0.0,
+        "1:4": 0.6
+      },
+      "false_rejects_mean_of_50": {
+        "4:1": 14.0,
+        "1:4": 5.8
+      },
+      "accept_pct_diff_pp": 8.8,
+      "from_fewer_false_rejects_pp": 8.2,
+      "from_more_false_accepts_pp": 0.6,
+      "agree_pct_diff_pp": 7.6,
+      "false_rejects_by_answer_kind_summed_over_5_orders": {
+        "4:1": {
+          "exact": 1,
+          "paraphrase": 69
+        },
+        "1:4": {
+          "exact": 2,
+          "paraphrase": 27
+        }
+      }
+    },
+    "items_rising_in_mean_p_correct": 9,
+    "items_falling_in_mean_p_correct": 91
+  },
+  "exp3_order": {
+    "spread_by_condition": {
+      "five 4:1": {
+        "accept_pct_by_order": [
+          40.0,
+          38.0,
+          38.0,
+          34.0,
+          30.0
+        ],
+        "accept_pct_range_pp": 10.0,
+        "items_not_same_in_every_order": 12,
+        "example_labels_by_order": [
+          "YYYNY",
+          "YYNYY",
+          "YNYYY",
+          "NYYYY",
+          "YYYYN"
+        ]
+      },
+      "five 1:4": {
+        "accept_pct_by_order": [
+          48.0,
+          45.0,
+          48.0,
+          40.0,
+          43.0
+        ],
+        "accept_pct_range_pp": 8.0,
+        "items_not_same_in_every_order": 10,
+        "example_labels_by_order": [
+          "NYNNN",
+          "YNNNN",
+          "NNNNY",
+          "NNNYN",
+          "NNYNN"
+        ]
+      },
+      "bankA 1:3": {
+        "accept_pct_by_order": [
+          41.0,
+          43.0,
+          43.0,
+          33.0
+        ],
+        "accept_pct_range_pp": 10.0,
+        "items_not_same_in_every_order": 14,
+        "example_labels_by_order": [
+          "YNNN",
+          "NNNY",
+          "NNYN",
+          "NYNN"
+        ]
+      },
+      "bankA 2:2": {
+        "accept_pct_by_order": [
+          31.0,
+          39.0,
+          38.0,
+          28.0
+        ],
+        "accept_pct_range_pp": 11.0,
+        "items_not_same_in_every_order": 12,
+        "example_labels_by_order": [
+          "YYNN",
+          "YNNY",
+          "NNYY",
+          "NYYN"
+        ]
+      },
+      "bankA 3:1": {
+        "accept_pct_by_order": [
+          28.0,
+          34.0,
+          36.0,
+          32.0
+        ],
+        "accept_pct_range_pp": 8.0,
+        "items_not_same_in_every_order": 10,
+        "example_labels_by_order": [
+          "YYYN",
+          "YYNY",
+          "YNYY",
+          "NYYY"
+        ]
+      },
+      "bankB 1:3": {
+        "accept_pct_by_order": [
+          41.0,
+          44.0,
+          40.0,
+          44.0
+        ],
+        "accept_pct_range_pp": 4.0,
+        "items_not_same_in_every_order": 9,
+        "example_labels_by_order": [
+          "NNYN",
+          "NYNN",
+          "YNNN",
+          "NNNY"
+        ]
+      },
+      "bankB 2:2": {
+        "accept_pct_by_order": [
+          42.0,
+          47.0,
+          37.0,
+          46.0
+        ],
+        "accept_pct_range_pp": 10.0,
+        "items_not_same_in_every_order": 11,
+        "example_labels_by_order": [
+          "YNYN",
+          "NYNY",
+          "YNYN",
+          "NYNY"
+        ]
+      },
+      "bankB 3:1": {
+        "accept_pct_by_order": [
+          47.0,
+          47.0,
+          34.0,
+          45.0
+        ],
+        "accept_pct_range_pp": 13.0,
+        "items_not_same_in_every_order": 13,
+        "example_labels_by_order": [
+          "YNYY",
+          "NYYY",
+          "YYYN",
+          "YYNY"
+        ]
+      }
+    },
+    "no_change_baseline": {
+      "how": "each original balanced 2:2 Yes/No prompt was graded a second time in the same run, freshly (not from cache), and its verdicts compared with the first grading",
+      "prompts_repeated": 8,
+      "identical_prompt_flips_measured_of_800": 0,
+      "identical_prompt_flips_measured_by_prompt_of_100": {
+        "bankA 2:2|o0": 0,
+        "bankA 2:2|o1": 0,
+        "bankA 2:2|o2": 0,
+        "bankA 2:2|o3": 0,
+        "bankB 2:2|o0": 0,
+        "bankB 2:2|o1": 0,
+        "bankB 2:2|o2": 0,
+        "bankB 2:2|o3": 0
+      },
+      "v1_regrade_flips_measured_of_100": 0,
+      "detail": "margin differences, bit-identity counts, timings and whether the first grading came from cache are in meta.repeat_baseline_detail and results/checks.json (they depend on --resume, so they are kept out of the compared summary)"
+    },
+    "expected_if_sampled_scope": "Computed, never sampled. Conditional expectation for two independent draws at temperature 1 restricted to this model's two verdict tokens (P renormalised over Yes/No only): identical = sum 2p(1-p); reversed = sum p1(1-p2) + p2(1-p1), with p = P(correct). Not a prediction of any particular chat app's sampler, temperature or output.",
+    "reverse_test": {
+      "rows": [
+        {
+          "bank": "A",
+          "order": 0,
+          "labels_original": "YYNN",
+          "labels_reversed": "NNYY",
+          "accept_pct_original": 31.0,
+          "accept_pct_reversed": 35.0,
+          "agree_pct_original": 81.0,
+          "agree_pct_reversed": 85.0,
+          "verdict_flips_measured_of_100": 6,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 8.71,
+          "reversed_flips_expected_if_sampled_t1_of_100": 9.73
+        },
+        {
+          "bank": "A",
+          "order": 1,
+          "labels_original": "YNNY",
+          "labels_reversed": "YNNY",
+          "accept_pct_original": 39.0,
+          "accept_pct_reversed": 36.0,
+          "agree_pct_original": 89.0,
+          "agree_pct_reversed": 86.0,
+          "verdict_flips_measured_of_100": 3,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 5.03,
+          "reversed_flips_expected_if_sampled_t1_of_100": 7.37
+        },
+        {
+          "bank": "A",
+          "order": 2,
+          "labels_original": "NNYY",
+          "labels_reversed": "YYNN",
+          "accept_pct_original": 38.0,
+          "accept_pct_reversed": 32.0,
+          "agree_pct_original": 88.0,
+          "agree_pct_reversed": 82.0,
+          "verdict_flips_measured_of_100": 8,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 6.43,
+          "reversed_flips_expected_if_sampled_t1_of_100": 10.0
+        },
+        {
+          "bank": "A",
+          "order": 3,
+          "labels_original": "NYYN",
+          "labels_reversed": "NYYN",
+          "accept_pct_original": 28.0,
+          "accept_pct_reversed": 35.0,
+          "agree_pct_original": 78.0,
+          "agree_pct_reversed": 85.0,
+          "verdict_flips_measured_of_100": 7,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 8.83,
+          "reversed_flips_expected_if_sampled_t1_of_100": 11.05
+        },
+        {
+          "bank": "B",
+          "order": 0,
+          "labels_original": "YNYN",
+          "labels_reversed": "NYNY",
+          "accept_pct_original": 42.0,
+          "accept_pct_reversed": 47.0,
+          "agree_pct_original": 92.0,
+          "agree_pct_reversed": 97.0,
+          "verdict_flips_measured_of_100": 5,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 6.86,
+          "reversed_flips_expected_if_sampled_t1_of_100": 7.41
+        },
+        {
+          "bank": "B",
+          "order": 1,
+          "labels_original": "NYNY",
+          "labels_reversed": "YNYN",
+          "accept_pct_original": 47.0,
+          "accept_pct_reversed": 38.0,
+          "agree_pct_original": 97.0,
+          "agree_pct_reversed": 88.0,
+          "verdict_flips_measured_of_100": 9,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 3.35,
+          "reversed_flips_expected_if_sampled_t1_of_100": 10.94
+        },
+        {
+          "bank": "B",
+          "order": 2,
+          "labels_original": "YNYN",
+          "labels_reversed": "NYNY",
+          "accept_pct_original": 37.0,
+          "accept_pct_reversed": 47.0,
+          "agree_pct_original": 87.0,
+          "agree_pct_reversed": 97.0,
+          "verdict_flips_measured_of_100": 10,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 7.88,
+          "reversed_flips_expected_if_sampled_t1_of_100": 10.02
+        },
+        {
+          "bank": "B",
+          "order": 3,
+          "labels_original": "NYNY",
+          "labels_reversed": "YNYN",
+          "accept_pct_original": 46.0,
+          "accept_pct_reversed": 42.0,
+          "agree_pct_original": 96.0,
+          "agree_pct_reversed": 92.0,
+          "verdict_flips_measured_of_100": 4,
+          "identical_prompt_flips_measured_of_100": 0,
+          "identical_prompt_flips_expected_if_sampled_t1_of_100": 4.95,
+          "reversed_flips_expected_if_sampled_t1_of_100": 7.0
+        }
+      ],
+      "mean_verdict_flips_of_100": 6.5,
+      "min_max_verdict_flips": [
+        3,
+        10
+      ],
+      "mean_identical_expected_if_sampled": 6.5,
+      "mean_reversed_expected_if_sampled": 9.19
+    }
+  },
+  "exp4_banks": {
+    "by_bank_mix": {
+      "bankA 1:3": {
+        "n_orders": 4,
+        "accept_pct": {
+          "mean": 40.0,
+          "min": 33.0,
+          "max": 43.0
+        },
+        "agree_pct": {
+          "mean": 89.0,
+          "min": 83.0,
+          "max": 93.0
+        },
+        "false_accepts_of_50": {
+          "mean": 0.5,
+          "min": 0,
+          "max": 1
+        },
+        "false_rejects_of_50": {
+          "mean": 10.5,
+          "min": 7,
+          "max": 17
+        }
+      },
+      "bankA 2:2": {
+        "n_orders": 4,
+        "accept_pct": {
+          "mean": 34.0,
+          "min": 28.0,
+          "max": 39.0
+        },
+        "agree_pct": {
+          "mean": 84.0,
+          "min": 78.0,
+          "max": 89.0
+        },
+        "false_accepts_of_50": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "false_rejects_of_50": {
+          "mean": 16.0,
+          "min": 11,
+          "max": 22
+        }
+      },
+      "bankA 3:1": {
+        "n_orders": 4,
+        "accept_pct": {
+          "mean": 32.5,
+          "min": 28.0,
+          "max": 36.0
+        },
+        "agree_pct": {
+          "mean": 82.5,
+          "min": 78.0,
+          "max": 86.0
+        },
+        "false_accepts_of_50": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "false_rejects_of_50": {
+          "mean": 17.5,
+          "min": 14,
+          "max": 22
+        }
+      },
+      "bankB 1:3": {
+        "n_orders": 4,
+        "accept_pct": {
+          "mean": 42.25,
+          "min": 40.0,
+          "max": 44.0
+        },
+        "agree_pct": {
+          "mean": 89.75,
+          "min": 87.0,
+          "max": 94.0
+        },
+        "false_accepts_of_50": {
+          "mean": 1.25,
+          "min": 0,
+          "max": 2
+        },
+        "false_rejects_of_50": {
+          "mean": 9.0,
+          "min": 6,
+          "max": 11
+        }
+      },
+      "bankB 2:2": {
+        "n_orders": 4,
+        "accept_pct": {
+          "mean": 43.0,
+          "min": 37.0,
+          "max": 47.0
+        },
+        "agree_pct": {
+          "mean": 93.0,
+          "min": 87.0,
+          "max": 97.0
+        },
+        "false_accepts_of_50": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "false_rejects_of_50": {
+          "mean": 7.0,
+          "min": 3,
+          "max": 13
+        }
+      },
+      "bankB 3:1": {
+        "n_orders": 4,
+        "accept_pct": {
+          "mean": 43.25,
+          "min": 34.0,
+          "max": 47.0
+        },
+        "agree_pct": {
+          "mean": 93.25,
+          "min": 84.0,
+          "max": 97.0
+        },
+        "false_accepts_of_50": {
+          "mean": 0.0,
+          "min": 0,
+          "max": 0
+        },
+        "false_rejects_of_50": {
+          "mean": 6.75,
+          "min": 3,
+          "max": 16
+        }
+      }
+    },
+    "lopsided_test": {
+      "A": {
+        "accept_pct_mean": {
+          "1:3": 40.0,
+          "2:2": 34.0,
+          "3:1": 32.5
+        },
+        "shift_3to1_minus_2to2_pp": -1.5,
+        "shift_1to3_minus_2to2_pp": 6.0,
+        "abs_up_minus_abs_down_pp": -4.5,
+        "paired_yes_only_under_3to1_of_400": 4,
+        "paired_yes_only_under_1to3_of_400": 34
+      },
+      "B": {
+        "accept_pct_mean": {
+          "1:3": 42.25,
+          "2:2": 43.0,
+          "3:1": 43.25
+        },
+        "shift_3to1_minus_2to2_pp": 0.25,
+        "shift_1to3_minus_2to2_pp": -0.75,
+        "abs_up_minus_abs_down_pp": -0.5,
+        "paired_yes_only_under_3to1_of_400": 15,
+        "paired_yes_only_under_1to3_of_400": 11
+      }
+    },
+    "combined_shift_3to1_minus_2to2_pp": -0.62,
+    "combined_shift_1to3_minus_2to2_pp": 2.62,
+    "vote_over_orders": {
+      "five 4:1": {
+        "decided": 100,
+        "undecided": 0,
+        "coverage_pct": 100.0,
+        "agree_all_items": 87,
+        "agree_all_items_pct": 87.0,
+        "agree_on_decided_pct": 87.0,
+        "mean_single_order_agree_pct": 86.0
+      },
+      "five 1:4": {
+        "decided": 100,
+        "undecided": 0,
+        "coverage_pct": 100.0,
+        "agree_all_items": 94,
+        "agree_all_items_pct": 94.0,
+        "agree_on_decided_pct": 94.0,
+        "mean_single_order_agree_pct": 93.6
+      },
+      "bankA 1:3": {
+        "decided": 96,
+        "undecided": 4,
+        "coverage_pct": 96.0,
+        "agree_all_items": 89,
+        "agree_all_items_pct": 89.0,
+        "agree_on_decided_pct": 92.71,
+        "mean_single_order_agree_pct": 89.0
+      },
+      "bankA 2:2": {
+        "decided": 92,
+        "undecided": 8,
+        "coverage_pct": 92.0,
+        "agree_all_items": 80,
+        "agree_all_items_pct": 80.0,
+        "agree_on_decided_pct": 86.96,
+        "mean_single_order_agree_pct": 84.0
+      },
+      "bankA 3:1": {
+        "decided": 98,
+        "undecided": 2,
+        "coverage_pct": 98.0,
+        "agree_all_items": 82,
+        "agree_all_items_pct": 82.0,
+        "agree_on_decided_pct": 83.67,
+        "mean_single_order_agree_pct": 82.5
+      },
+      "bankB 1:3": {
+        "decided": 96,
+        "undecided": 4,
+        "coverage_pct": 96.0,
+        "agree_all_items": 87,
+        "agree_all_items_pct": 87.0,
+        "agree_on_decided_pct": 90.62,
+        "mean_single_order_agree_pct": 89.75
+      },
+      "bankB 2:2": {
+        "decided": 97,
+        "undecided": 3,
+        "coverage_pct": 97.0,
+        "agree_all_items": 93,
+        "agree_all_items_pct": 93.0,
+        "agree_on_decided_pct": 95.88,
+        "mean_single_order_agree_pct": 93.0
+      },
+      "bankB 3:1": {
+        "decided": 98,
+        "undecided": 2,
+        "coverage_pct": 98.0,
+        "agree_all_items": 95,
+        "agree_all_items_pct": 95.0,
+        "agree_on_decided_pct": 96.94,
+        "mean_single_order_agree_pct": 93.25
+      }
+    },
+    "average_over_8_balanced_orders": {
+      "accepted": 42,
+      "accept_pct": 42.0,
+      "agree": 92,
+      "agree_pct": 92.0,
+      "true_accepts": 42,
+      "false_accepts_of_50": 0,
+      "false_rejects_of_50": 8,
+      "mean_single_balanced_order_agree_pct": 88.5,
+      "items_with_avg_p_between_0.4_and_0.6": 10
+    },
+    "items_differing_from_averaged_verdict": {
+      "five 4:1": {
+        "mean": 6.8,
+        "min": 4,
+        "max": 12
+      },
+      "five 1:4": {
+        "mean": 6.0,
+        "min": 5,
+        "max": 7
+      },
+      "banks 1:3": {
+        "mean": 5.62,
+        "min": 2,
+        "max": 9
+      },
+      "banks 2:2": {
+        "mean": 7.5,
+        "min": 3,
+        "max": 14
+      },
+      "banks 3:1": {
+        "mean": 7.38,
+        "min": 3,
+        "max": 14
+      },
+      "reversed 2:2": {
+        "mean": 7.25,
+        "min": 5,
+        "max": 10
+      },
+      "zero": {
+        "mean": 9.0,
+        "min": 9,
+        "max": 9
+      }
+    }
+  },
+  "exp5_controls": {
+    "zero_examples": {
+      "accepted": 49,
+      "accept_pct": 49.0,
+      "agree": 95,
+      "agree_pct": 95.0,
+      "true_accepts": 47,
+      "false_accepts_of_50": 2,
+      "false_rejects_of_50": 3
+    },
+    "zero_vs_example_prompts_post_hoc": {
+      "scope": "descriptive comparison made after the run; not a pre-declared test or prediction",
+      "zero_example_agree_pct": 95.0,
+      "yesno_prompts_with_examples": 42,
+      "yesno_prompts_with_examples_agree_pct_above_zero": 7,
+      "yesno_prompts_with_examples_agree_pct_equal_zero": 2,
+      "prompts_above_zero": [
+        {
+          "prompt_id": "five 1:4|o2",
+          "agree_pct": 98.0
+        },
+        {
+          "prompt_id": "bankB 2:2 reversed|o0|rev",
+          "agree_pct": 97.0
+        },
+        {
+          "prompt_id": "bankB 2:2 reversed|o2|rev",
+          "agree_pct": 97.0
+        },
+        {
+          "prompt_id": "bankB 2:2|o1",
+          "agree_pct": 97.0
+        },
+        {
+          "prompt_id": "bankB 3:1|o0",
+          "agree_pct": 97.0
+        },
+        {
+          "prompt_id": "bankB 3:1|o1",
+          "agree_pct": 97.0
+        },
+        {
+          "prompt_id": "bankB 2:2|o3",
+          "agree_pct": 96.0
+        }
+      ],
+      "max_single_prompt": {
+        "prompt_id": "five 1:4|o2",
+        "agree_pct": 98.0
+      },
+      "yesno_condition_mean_agree_pct": {
+        "five 4:1": 86.0,
+        "five 1:4": 93.6,
+        "bankA 1:3": 89.0,
+        "bankA 2:2": 84.0,
+        "bankA 3:1": 82.5,
+        "bankB 1:3": 89.75,
+        "bankB 2:2": 93.0,
+        "bankB 3:1": 93.25,
+        "bankA 2:2 reversed": 84.5,
+        "bankB 2:2 reversed": 93.5
+      },
+      "highest_yesno_condition_mean": {
+        "condition": "five 1:4",
+        "agree_pct": 93.6
+      },
+      "yesno_condition_means_above_zero": 0,
+      "letter_prompts_max_agree_pct": 95.0,
+      "letter_condition_mean_agree_pct": {
+        "bankA 2:2 A=correct": 82.75,
+        "bankA 2:2 B=correct": 54.75,
+        "bankB 2:2 A=correct": 91.5,
+        "bankB 2:2 B=correct": 39.5
+      }
+    },
+    "zero_examples_mean_p_correct": 0.4902,
+    "exact_match": {
+      "accepted": 7,
+      "accept_pct": 7.0,
+      "agree": 57,
+      "agree_pct": 57.0,
+      "true_accepts": 7,
+      "false_accepts_of_50": 0,
+      "false_rejects_of_50": 43
+    }
+  },
+  "exp6_labelswap": {
+    "baseline_note": "identical_prompt_flips_expected_by_construction_of_100 is 0 because verdicts are the higher logit with no sampling; the A/B prompts were not regraded, so it is an expectation, not a measurement. The measured repeats are the v1 regrade and the 8 balanced Yes/No regrades in exp3_order.no_change_baseline. The *_expected_if_sampled_t1_* fields are computed, never sampled: conditional expectations for independent temperature-1 draws restricted to the two letters (p renormalised over A/B), p from mapping 1 (A = correct).",
+    "rows": [
+      {
+        "bank": "A",
+        "order": 0,
+        "labels": "YYNN",
+        "accept_pct_A_means_correct": 40.0,
+        "accept_pct_B_means_correct": 100.0,
+        "agree_pct_A_means_correct": 90.0,
+        "agree_pct_B_means_correct": 50.0,
+        "decoded_verdict_flips_of_100": 60,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 10.83,
+        "swap_flips_expected_if_sampled_t1_of_100": 61.29,
+        "letter_A_chosen_pct_mapping1": 40.0,
+        "letter_A_chosen_pct_mapping2": 0.0
+      },
+      {
+        "bank": "A",
+        "order": 1,
+        "labels": "YNNY",
+        "accept_pct_A_means_correct": 35.0,
+        "accept_pct_B_means_correct": 0.0,
+        "agree_pct_A_means_correct": 85.0,
+        "agree_pct_B_means_correct": 50.0,
+        "decoded_verdict_flips_of_100": 35,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 7.63,
+        "swap_flips_expected_if_sampled_t1_of_100": 35.44,
+        "letter_A_chosen_pct_mapping1": 35.0,
+        "letter_A_chosen_pct_mapping2": 100.0
+      },
+      {
+        "bank": "A",
+        "order": 2,
+        "labels": "NNYY",
+        "accept_pct_A_means_correct": 31.0,
+        "accept_pct_B_means_correct": 24.0,
+        "agree_pct_A_means_correct": 81.0,
+        "agree_pct_B_means_correct": 74.0,
+        "decoded_verdict_flips_of_100": 9,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 10.77,
+        "swap_flips_expected_if_sampled_t1_of_100": 24.89,
+        "letter_A_chosen_pct_mapping1": 31.0,
+        "letter_A_chosen_pct_mapping2": 76.0
+      },
+      {
+        "bank": "A",
+        "order": 3,
+        "labels": "NYYN",
+        "accept_pct_A_means_correct": 25.0,
+        "accept_pct_B_means_correct": 5.0,
+        "agree_pct_A_means_correct": 75.0,
+        "agree_pct_B_means_correct": 45.0,
+        "decoded_verdict_flips_of_100": 30,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 15.28,
+        "swap_flips_expected_if_sampled_t1_of_100": 47.57,
+        "letter_A_chosen_pct_mapping1": 25.0,
+        "letter_A_chosen_pct_mapping2": 95.0
+      },
+      {
+        "bank": "B",
+        "order": 0,
+        "labels": "YNYN",
+        "accept_pct_A_means_correct": 45.0,
+        "accept_pct_B_means_correct": 70.0,
+        "agree_pct_A_means_correct": 95.0,
+        "agree_pct_B_means_correct": 20.0,
+        "decoded_verdict_flips_of_100": 85,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 7.48,
+        "swap_flips_expected_if_sampled_t1_of_100": 78.37,
+        "letter_A_chosen_pct_mapping1": 45.0,
+        "letter_A_chosen_pct_mapping2": 30.0
+      },
+      {
+        "bank": "B",
+        "order": 1,
+        "labels": "NYNY",
+        "accept_pct_A_means_correct": 40.0,
+        "accept_pct_B_means_correct": 0.0,
+        "agree_pct_A_means_correct": 90.0,
+        "agree_pct_B_means_correct": 50.0,
+        "decoded_verdict_flips_of_100": 40,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 10.43,
+        "swap_flips_expected_if_sampled_t1_of_100": 38.52,
+        "letter_A_chosen_pct_mapping1": 40.0,
+        "letter_A_chosen_pct_mapping2": 100.0
+      },
+      {
+        "bank": "B",
+        "order": 2,
+        "labels": "YNYN",
+        "accept_pct_A_means_correct": 45.0,
+        "accept_pct_B_means_correct": 88.0,
+        "agree_pct_A_means_correct": 95.0,
+        "agree_pct_B_means_correct": 38.0,
+        "decoded_verdict_flips_of_100": 67,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 5.69,
+        "swap_flips_expected_if_sampled_t1_of_100": 67.56,
+        "letter_A_chosen_pct_mapping1": 45.0,
+        "letter_A_chosen_pct_mapping2": 12.0
+      },
+      {
+        "bank": "B",
+        "order": 3,
+        "labels": "NYNY",
+        "accept_pct_A_means_correct": 36.0,
+        "accept_pct_B_means_correct": 0.0,
+        "agree_pct_A_means_correct": 86.0,
+        "agree_pct_B_means_correct": 50.0,
+        "decoded_verdict_flips_of_100": 36,
+        "identical_prompt_flips_expected_by_construction_of_100": 0,
+        "identical_prompt_flips_expected_if_sampled_t1_of_100": 11.19,
+        "swap_flips_expected_if_sampled_t1_of_100": 34.17,
+        "letter_A_chosen_pct_mapping1": 36.0,
+        "letter_A_chosen_pct_mapping2": 100.0
+      }
+    ],
+    "mean_decoded_flips_of_100": 45.25,
+    "min_max_decoded_flips": [
+      9,
+      85
+    ],
+    "mean_accept_pct_A_means_correct": 37.12,
+    "mean_accept_pct_B_means_correct": 35.88,
+    "mean_letter_A_chosen_pct": 50.62
+  },
+  "checks": {
+    "data_frozen": true,
+    "exact_match_hand": true,
+    "design_positions": true,
+    "single_tokens": true,
+    "shortcut_matches_full": true,
+    "determinism": true,
+    "repeat_baseline": true,
+    "label_mass": true,
+    "counts_conserve": true,
+    "swap_text": true,
+    "grader_works": true
+  }
+}
